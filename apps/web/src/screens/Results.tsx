@@ -116,7 +116,7 @@ function Podium({ entries }: { entries: RankEntryView[] }) {
   }, [reduce, ranked.length]);
 
   return (
-    <section className="grid grid-cols-3 items-end gap-2 pt-4" aria-label="Podio">
+    <section className="grid grid-cols-3 items-end gap-2 pt-4" aria-label={copy.podium}>
       {PODIUM.map(({ place, height, tone, delay, medal: icon }) => {
         const entry = ranked[place - 1];
         return (
@@ -147,7 +147,7 @@ function Podium({ entries }: { entries: RankEntryView[] }) {
                 tone,
               )}
             >
-              <span role="img" aria-label={`Puesto ${place}`}>
+              <span role="img" aria-label={copy.place(place)}>
                 {icon}
               </span>
             </div>

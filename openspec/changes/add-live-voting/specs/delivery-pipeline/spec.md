@@ -81,8 +81,8 @@ The repository MUST NOT contain personal data: no personal emails, no phone numb
 - **THEN** no commit shows a personal email
 
 ### Requirement: English-only repository content
-Everything in the repository (code, comments, documentation, specs, commit messages and pull request texts) MUST be written in English. The only exception is player-facing UI copy, which MUST live in a single UI copy module.
+Everything in the repository (code, comments, documentation, specs, commit messages and pull request texts) MUST be written in English. The only exception is player-facing UI copy, which MUST live in a single UI copy module, apart from the game defaults the server owns (default room title and category suggestions) and the app description in the web app's metadata.
 
 #### Scenario: Reviewing a pull request
 - **WHEN** a pull request adds documentation, comments or tests
-- **THEN** they are written in English, and any non-English text is limited to the UI copy module
+- **THEN** they are written in English, and any non-English text is player-facing copy in one of those places

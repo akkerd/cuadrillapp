@@ -62,7 +62,7 @@ export function Home() {
       </div>
 
       <div className="grid gap-4">
-        <Button size="lg" icon={Plus} onClick={() => navigate("/crear")}>
+        <Button size="lg" icon={Plus} onClick={() => navigate("/create")}>
           {copy.create}
         </Button>
         {joining ? (

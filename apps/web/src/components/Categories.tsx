@@ -33,7 +33,7 @@ export function CategoriesCard({ snapshot }: { snapshot: RoomSnapshot }) {
             {editable && (
               <>
                 <IconButton
-                  label={`Subir ${category.name}`}
+                  label={copy.moveUp(category.name)}
                   icon={ChevronUp}
                   tone="paper"
                   disabled={index === 0}
@@ -42,7 +42,7 @@ export function CategoriesCard({ snapshot }: { snapshot: RoomSnapshot }) {
                   }
                 />
                 <IconButton
-                  label={`Bajar ${category.name}`}
+                  label={copy.moveDown(category.name)}
                   icon={ChevronDown}
                   tone="paper"
                   disabled={index === snapshot.categories.length - 1}
@@ -51,13 +51,13 @@ export function CategoriesCard({ snapshot }: { snapshot: RoomSnapshot }) {
                   }
                 />
                 <IconButton
-                  label={`Editar ${category.name}`}
+                  label={copy.edit(category.name)}
                   icon={Pencil}
                   tone="sun"
                   onClick={() => setEditing(category)}
                 />
                 <IconButton
-                  label={`Borrar ${category.name}`}
+                  label={copy.remove(category.name)}
                   icon={Trash2}
                   tone="pink"
                   onClick={() => void act("category:delete", { categoryId: category.id })}

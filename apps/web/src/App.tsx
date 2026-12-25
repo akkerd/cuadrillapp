@@ -10,7 +10,7 @@ export function App() {
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<Home />} />
-        <Route path="/crear" element={<CreateScreen />} />
+        <Route path="/create" element={<CreateScreen />} />
         <Route path="/r/:code" element={<RoomScreen />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>

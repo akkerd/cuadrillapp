@@ -27,7 +27,7 @@ export function ShareCard({ code }: { code: string }) {
   return (
     <Card className="rotate-[0.6deg]">
       <p className="text-center text-5xl font-bold tracking-[0.25em] text-ink">
-        <span className="sr-only">Código: </span>
+        <span className="sr-only">{copy.codeLabel}</span>
         {code}
       </p>
       <div className="mt-4 grid grid-cols-3 gap-2">

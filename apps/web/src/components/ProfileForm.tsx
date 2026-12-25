@@ -10,7 +10,7 @@ import { Button, IconButton } from "./ui";
 
 export function RoleToggle({ value, onChange }: { value: Role; onChange: (role: Role) => void }) {
   return (
-    <div className="grid grid-cols-2 gap-2" role="radiogroup" aria-label="Rol">
+    <div className="grid grid-cols-2 gap-2" role="radiogroup" aria-label={copy.roleLabel}>
       {(["candidate", "voter"] as const).map((role) => (
         <button
           key={role}
