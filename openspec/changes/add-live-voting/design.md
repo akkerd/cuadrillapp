@@ -167,10 +167,10 @@ A score is an integer 0..40 (quarter points) everywhere in the backend and the p
 - Python 3.14 rather than 3.15 because of dependency wheel maturity; upgrading means changing `.python-version` and the base image.
 
 ### 12. Frontend
-- React 19 + Vite + React Router (routes `/`, `/crear`, `/r/:code`); screens: Home, Profile, Lobby, Voting, Results. Inside `/r/:code` the screen is derived from the snapshot's phase.
+- React 19 + Vite + React Router (routes `/`, `/create`, `/r/:code`); screens: Home, Profile, Lobby, Voting, Results. Inside `/r/:code` the screen is derived from the snapshot's phase.
 - Tailwind CSS v4 with tokens in CSS variables. Our own "party" palette: grape gradient background (#5B2EE5 → #8F3CF7), yellow #FFD23F, pink #FF5FA2, turquoise #22C9B7, orange #FF8A3D, ink #1E1338. Rounded typeface (Fredoka, self-hosted). Chunky buttons with a hard 3D-style bottom shadow and very rounded cards. Inspired by the feel of party games, without copying assets or the look of any specific game.
 - Motion for spring animations (respecting `prefers-reduced-motion`), `canvas-confetti` on the podium, `lucide-react` for icons, `qrcode` for the QR code (generated on the client). QR and confetti are loaded lazily.
-- All player-facing text lives in `apps/web/src/copy.ts`. The emoji list and category suggestions come from `@cuadrillapp/protocol` (defined once in Python).
+- All player-facing text, screen-reader labels included, lives in `apps/web/src/copy.ts`. Two things live elsewhere: the default room title and the category suggestions, which the server owns (`constants.py`, exported with the emoji list through `@cuadrillapp/protocol`), and the app description in `index.html` and the PWA manifest.
 - Biome (lint + format), `tsc --noEmit`, Vitest + Testing Library.
 
 ### 13. PWA

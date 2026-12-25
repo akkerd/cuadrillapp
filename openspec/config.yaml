@@ -27,8 +27,9 @@ context: |
 
   Conventions:
   - Everything in the repository is written in English: code, comments, docs, specs,
-    commits and pull requests. The only exception is player-facing UI copy, which
-    lives in apps/web/src/copy.ts (currently Spanish).
+    commits and pull requests. The only exception is player-facing UI copy,
+    which is in Spanish. It lives in apps/web/src/copy.ts, except the default room title
+    and category suggestions (constants.py) and the app description (index.html, manifest).
   - Buttons: an icon plus at most 1-2 short words; no long sentences.
   - The server is the authority: the client sends commands and renders snapshots.
   - Python: Ruff (lint + format), mypy strict, pytest + pytest-asyncio.

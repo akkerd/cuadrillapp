@@ -15,7 +15,9 @@ Vite frontend. The OpenSpec specs are the source of truth for behaviour.
 5. **After merging:** check that `https://<app>.onrender.com/healthz` returns the merged SHA.
 6. **No secrets or personal data** in the repo, tests or logs. Use fictional names in examples.
 7. **English only.** Code, comments, docs, specs, tests, commits and PR texts are written in English.
-   The only exception is player-facing UI copy, which lives in `apps/web/src/copy.ts`.
+   The only exception is player-facing UI copy, which is in Spanish and lives in
+   `apps/web/src/copy.ts`, except the default room title and category suggestions (`constants.py`)
+   and the app description (`index.html`, `vite.config.ts`).
 
 ## Commands
 
@@ -33,7 +35,8 @@ make verify     # everything CI runs
 - `apps/server/src/cuadrillapp/protocol/`: Pydantic models for commands and events. **Source of truth
   for the contract**: after changing them run `make gen` and commit `packages/protocol`.
 - `apps/server/src/cuadrillapp/realtime/hub.py`: Socket.IO. Validate → domain → store → broadcast.
-- `apps/web/src/copy.ts`: **every** UI string. Buttons = icon + 1-2 words; notices ≤ 3 words + emoji.
+- `apps/web/src/copy.ts`: **every** UI string, screen-reader labels included. Buttons = icon + 1-2
+  words; notices ≤ 3 words + emoji.
 - `e2e/tests/`: Playwright with several "phones" (browser contexts) against the real build.
 
 ## Invariants that must not break

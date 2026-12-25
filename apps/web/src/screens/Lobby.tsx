@@ -22,7 +22,7 @@ export function Lobby({ snapshot }: { snapshot: RoomSnapshot }) {
         {snapshot.me.isAdmin ? (
           <div className="flex flex-col gap-2">
             {!ready && (
-              <ul className="flex flex-wrap justify-center gap-2" aria-label="Falta">
+              <ul className="flex flex-wrap justify-center gap-2" aria-label={copy.missingLabel}>
                 {missing.map((item) => (
                   <li
                     key={item}
